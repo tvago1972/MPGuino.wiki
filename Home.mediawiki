@@ -29,7 +29,7 @@ MPGuino requires one of the following processors:
 * AVR ATmega2560 - Arduino Mega
 * AVR Atmega32U4 - Arduino Leonardo, TinkerKit! LCD
 
-MPGuino requires one of the following displays:
+MPGuino requires [[MPGuino ‐ Display Wiring|one of the following displays]]:
 * 16x2 direct output LCD display
 * 20x2 direct output LCD display
 * 20x4 direct output LCD display
