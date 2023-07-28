@@ -1,0 +1,3 @@
+16x2 LCD wiring diagram for Arduino Uno R3 (20x2, 20x4 LCD wiring similar)
+
+![uno-16x2LCD](https://github.com/tvago1972/MPGuino/assets/36653481/614a5e48-8f17-438c-bc8f-b39f723fdacb)
